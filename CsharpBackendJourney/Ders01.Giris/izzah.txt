@@ -1,0 +1,112 @@
+using System.Text;
+
+c# dilində hazır kitabxanalardan isdifadə edə bilirik
+bu kitabxanalarin içərisində əvvəlcədən hazırlanmış class-lar , metodlar və 
+başqa imkanlar mövcuddur.
+
+System.Text - c#-ın hazır namespace -lərindən biridir 
+using - həmin namespace- dən isdifadə edə biləcəyimizi bildirir 
+
+- ts dəki import məntiqi 
+
+Namespace nədir ? 
+
+əlaqəli class və digər tipləri müəyyən bir ad altında quruplaşdırır
+
+biz system.text in daxilində Encoding adlə clasdan isdifadə edəciyin
+
+-------------------------------------------------------------------
+
+Console.OutputEncoding = Encoding.UTF8;
+Console.InputEncoding = Encoding.UTF8;
+
+Console nədir ? 
+
+c# da konsolla işləmək üçün isdifadə etdiyimiz hazır classdır
+
+Console.WriteLine() - konsola yazı çıxarır
+Console.Write() - konsola yazı çıxarır ama yeni sətirə keçmir
+Console.ReadLine() - isdifadəçinin daxil etdiyi məlumatı oxuyur
+
+-----------
+OutPutEncoding  nədir ? 
+
+konsola çıxarılacaq mətnin hansı kodlaşdırma ilə göstəriləcəyini müəyyən edir
+
+Encoding.UTF8 - azərbaycan həriflərinin düzgün gösdərilməsinə kömək edir
+
+---------
+İnputEncoding nədir ? 
+
+konsola daxil edilən məlumatlarin hansı kodlaşdırma ilə oxunacağını müəyəyn edir
+
+---------
+EncodingşUTF8 nədir ? 
+
+Encoding - System.Text daxilində olan classdır 
+
+UTF8 isə onun hazır property - sidir
+müxdəlif dillərin həriflərini və simvollarını kodlaşdırmaq üçün isdifadə olunan standartdır
+
+
+---------------------------------------
+
+(1) - Console.WriteLine()
+
+Console.WriteLine("Salam");
+Console.WriteLine("Necəsən?");
+
+Salam
+Necəsən? 
+
+WriteLine() - məlumatı çıxardıqdan sonra avtomatik yeni sətirə keçir
+
+
+(2) - Console.Write()
+
+Console.Write("Salam")
+Console.Write("Necesen?")
+
+SalamNecesen 
+
+Write() - məlumatı yazır eyni sətirdə qalır
+
+
+------------------------------------
+
+- isdifadəçidən məlumat almaq 
+
+Console.Write("Adini yaz");
+string name = Console.ReadLine() ?? "";
+
+isdifadəçi konsolda diana yazib enter düymesine basarsa , name = diana olacaq 
+
+--------------------------------------
+
+int birthYear = int.Parse(yearText);
+
+konsoldan oxuduğumuz datani readline() metodu string olaraq verir ve biz o stringi 
+çeviririk rəqəmə - int.Parse() methodu ilə
+
+Qeyd - əgər isdifadəçi rəqəm yerinə string daxil eləsə məsələn "abs" yazsa 
+int.Parse() - çevirməni bacarmıyacaq və FormatException xətası yaranacaq
+
+-----------------------------------
+
+int currentYear = DateTime.Now.Year;
+
+DateTime - c# da tarix və saat məlumatlarını saxlamaq üçün istifadə olunan hazır structurdur
+
+DateTime.Now nədir?
+cari komputerin lokal tarixini və saatını qaytarır
+
+11.12.2026 10:30:00
+  
+Bəs .Year nə edir?
+həmin tarixdən sadəcə ili götürür
+
+-----------------------------------------
+
+Console.WriteLine($"Salam, {name}, Sən bu il {age} yaşına çatırsan.");
+
+Qeyd - mətinin əvvəlinə $ işarəsi yazdıqda , həmin mətinin içində {} vastəsilə dəyişənlərdən isdifadə edə biliirik
