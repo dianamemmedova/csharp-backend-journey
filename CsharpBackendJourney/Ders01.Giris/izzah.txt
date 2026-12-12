@@ -110,3 +110,38 @@ həmin tarixdən sadəcə ili götürür
 Console.WriteLine($"Salam, {name}, Sən bu il {age} yaşına çatırsan.");
 
 Qeyd - mətinin əvvəlinə $ işarəsi yazdıqda , həmin mətinin içində {} vastəsilə dəyişənlərdən isdifadə edə biliirik
+
+------------------------------------
+
+Type Conversion nədir?
+
+bir məlumatın tipinin başqa məlumat tipinə çevrilməsiidir 
+
+int age = 21;
+double newAge = age;  -> 21.0
+
+c# ta tip çevrilməsinin iki əsas növü var 
+1.implicit conversion - avtomatik çevrilme
+2.Explicit conversion - əl ilə, cast vasitəsilə çevrilmə
+
+--------------------
+    implict conversion
+
+int count = 10;
+long bigCount = count;
+
+--- deyisenin tipinin yoxlanilmasi 
+
+bigCount.GetType() funksiyasi 
+
+-------------------------
+     explicit conversion (cast)
+
+double price = 3.99; 
+int rounted = (int)price;
+--bu hissede cavab 3 olacaq çünki (int) yuvarlaşdırma aparmır sadece kesir hissesini atir
+
+---------------------------
+
+Math.Round() - yuvarlasdirma
+

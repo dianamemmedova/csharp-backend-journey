@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="Ders01.Giris/Ders01.Giris.csproj" />
   <Project Path="Ders01.Tapsiriqlar/Ders01.Tapsiriqlar.csproj" />
+  <Project Path="Ders02.Deyisenler/Ders02.Deyisenler.csproj" Id="3e4b2d30-fa3f-4d96-b0fd-c5cc66bd544d" />
+  <Project Path="Ders02.Tapsiriqlar/Ders02.Tapsiriqlar.csproj" Id="bc27fce0-8399-423e-a5e8-886d98a2dd1c" />
 </Solution>
