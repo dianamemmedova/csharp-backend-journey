@@ -139,3 +139,15 @@ Console.Write(" ili daxil et: ");
 
 
 
+do
+{
+    Console.WriteLine("bir seyler yaz : ");
+} while (Console.ReadLine() != "ok");
+
+
+string[] languages = { "c#", "Ts", "SQL" };
+
+foreach(string language in languages)
+{
+    Console.WriteLine(languages);
+}

@@ -6,4 +6,5 @@
   <Project Path="Ders03.Operatorlar/Ders03.Operatorlar.csproj" Id="15491eda-52bb-41ad-a1a1-f9397628a8fe" />
   <Project Path="Ders04.Sertler/Ders04.Sertler.csproj" Id="1d31055c-000e-4af6-8f27-0b14af57ada0" />
   <Project Path="Ders04.Tapsiriqlar/Ders04.Tapsiriqlar.csproj" Id="39ac5da1-4a85-485f-be3a-49ebe6d10944" />
+  <Project Path="Ders05.Dovrler/Ders05.Dovrler.csproj" Id="42c89100-a5cb-4136-a10c-4c45432c39ab" />
 </Solution>

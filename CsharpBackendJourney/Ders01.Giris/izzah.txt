@@ -188,3 +188,29 @@ helli ucun formati aciq sekilde yaziriq - hemise nokde
 using System.Globalization 
 
 double.TryParse(input, NumberStyle.Float , CultureInfo.InvariantCulture, out double value)
+
+--------------------------------------------------------------
+
+//  başlanğıc; şərt;  addım
+for (int i = 1; i <= 5; i++)
+{
+    Console.WriteLine(i);   // 1 2 3 4 5
+}
+
+int count = 5;
+
+while(count >0)
+{
+  Console.WriteLine(count);
+  count--;
+}
+
+
+
+do 
+{
+    Console.writeLine("bir seyler yaz : ");
+} while(Console.ReadLine() != "ok");
+
+• break — dövrdən tamamilə çıx 
+ continue - bu addımı ötür, növbəti addıma keç
