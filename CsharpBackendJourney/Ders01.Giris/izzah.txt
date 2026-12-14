@@ -145,3 +145,46 @@ int rounted = (int)price;
 
 Math.Round() - yuvarlasdirma
 
+"banker's rounding" 
+Math.Round(2.5) - bize 2 verir 
+çünki , ədəd düz ortadadırsa , ədəd yuxarıya yox ən yaxın cüt ədədə yuvarlaqlaşdırılır
+
+Həqiqi cəm: 0.5 + 1.5 + 2.5 + 3.5 = 8
+Həmişə yuxarı: 1 + 2 + 3 + 4 = 10 (2 vahid səhv)
+Cütə doğru: 0 + 2 + 2 + 4 = 8 (dəqiq)
+
+- Math.Round(2.5, MidpointRounding.AwayFromZero); 
+bu formada yazdiqda normal yuxariya yuvarlaqlaşdırır
+
+----------------------------------------------------------------------------
+-----------------------------Operatorlar--------------------------------
+
+ədədləri formatlamaq 
+
+{dəyər: format}
+
+F2 -> vergüldən sonra 2 rəqəmi yaz => 122.34
+N2 -> minliklər ayrılır + vergüldən sonra 2 rəqəm yazılır => 1,234,567.89
+N0 -> minliklere ayirir kesir hisse yoxdur 
+P1 -> faiz (0.185) => 18.5%
+
+
+---- bos stringi yoxlamaq isdesen -> string.IsNullOrWhiteSpace
+
+int.Parse("abs") - FormatException atır və proqram çökür
+int.TryParse(input, out int number)  - excepption atmır 
+çevrilmə alındısa true , alınmadısa false qaytarır 
+nəticəni isə out parametirinə yazır
+
+------------------------
+
+double ve decimalda parse edende c# komputerin regional ayarina baxir 
+azaerbaycan ayarinda kesiri ayiran hisse verguldur -> 12,3 
+ona gorede nokde ile yazanda error verecek 
+
+helli ucun formati aciq sekilde yaziriq - hemise nokde 
+-----> CultureInfo.InvariantCulture isdifade edilir
+
+using System.Globalization 
+
+double.TryParse(input, NumberStyle.Float , CultureInfo.InvariantCulture, out double value)

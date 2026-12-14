@@ -95,3 +95,5 @@ Console.WriteLine((int)-3.99);
 Console.WriteLine(Math.Round(3.5));
 Console.WriteLine(Math.Round(2.5));
 
+// aaaa cavabi 2 oldu be sniye ? 
+
