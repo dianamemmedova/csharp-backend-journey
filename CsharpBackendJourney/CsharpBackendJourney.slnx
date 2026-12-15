@@ -9,4 +9,5 @@
   <Project Path="Ders05.Dovrler/Ders05.Dovrler.csproj" Id="42c89100-a5cb-4136-a10c-4c45432c39ab" />
   <Project Path="Ders05.Tapsiriqlar/Ders05.Tapsiriqlar.csproj" Id="b2027be6-6088-49df-8671-836a8a3f7561" />
   <Project Path="Ders06.Kolleksiyalar/Ders06.Kolleksiyalar.csproj" Id="53d74623-aa0b-4150-9405-3821efcf932f" />
+  <Project Path="Ders06.Tapsiriqlar/Ders06.Tapsiriqlar.csproj" Id="779597c9-3315-4476-87ea-8b28a62124d6" />
 </Solution>
